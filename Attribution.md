@@ -1,14 +1,14 @@
-Up: UserManual, Prev: [Rewriting|Rewriting], Next: [Machines|Machines]
+Up: UserManual, Prev: [[Rewriting|Rewriting.md]], Next: [[Machines|Machines]]
 
 This page provides an overview of Kiama's support for
 _attribute grammars_. For the context in which this part of the library
-operates, see [Context|Context]. Attribute grammars are used in the following
+operates, see [[Context|Context]]. Attribute grammars are used in the following
 examples.
 
-  * [Dataflow|Dataflow]
+  * [[Dataflow|Dataflow]]
   * ISWIM
-  * [Lambda2|Lambda2]
-  * [Oberon0|Oberon0]
+  * [[Lambda2|Lambda2]]
+  * [[Oberon0|Oberon0]]
   * Obr
   * OneOhOneCompanies
   * PicoJava
@@ -17,7 +17,7 @@ examples.
   * Transform
 
 More information about Kiama attribute grammars can be found via the
-[Research|Research] page.
+[[Research|Research]] page.
 
 ## Introduction ##
 
@@ -63,7 +63,7 @@ imports all names from the `Attribution` object.
 
 To get full support for pattern matching in
 attribute definitions it is best to use data structures constructed
-from instances of case classes as described in [Context|Context].
+from instances of case classes as described in [[Context|Context]].
 
 ## Repmin ##
 
@@ -176,7 +176,7 @@ Since attributes are just functions, `n->a` is exactly the same as `a (n)`.
 The arrow form is usually used since it puts the focus on the
 node, but the function call form can be useful sometimes to
 match domain notation more closely. (For example, see the `in` and `out`
-attributes in the [Dataflow|Dataflow] example.)
+attributes in the [[Dataflow|Dataflow]] example.)
 
 Continuing with the other Repmin attributes, we can define the local
 minimum as follows.
@@ -241,7 +241,7 @@ same level as a node. All of these node properties will work for any
 child that implements `Attributable`, but also recursively for the contents
 of any tuple, `Some` or `GenTraversable` child. For example, if `x`
 is a node that has a tuple child which contains `Attribtuable` node
-`y`, then the parent of `y` will be `x`. See [Collections|Collections] for more
+`y`, then the parent of `y` will be `x`. See [[Collections|Collections]] for more
 discussion of this point.
 
 We use both `parent` and `isRoot` in the definition of `globmin`. If
@@ -270,7 +270,7 @@ Scala programs without any pre-processing or meta-programming.
 `Attributable` provides some other operations such as the `->`
 notation for accessing attributes and a `clone` method. The
 `Attributable` companion object provides a `deepclone` operation
-that uses the Kiama [Rewriting|Rewriting] library and `clone` to clone a
+that uses the Kiama [[Rewriting|Rewriting]] library and `clone` to clone a
 whole `Attributable` tree.
 
 (Kiama also provides a
@@ -376,7 +376,7 @@ val a : CachedAttribute[U,V] =
 
 matches both on the `U` node to which it is applied (with `upat`) and
 on the parent of the `U` node (with `ppat`). An example of the use of
-`childAttr` can be found in the [Dataflow|Dataflow] example.
+`childAttr` can be found in the [[Dataflow|Dataflow]] example.
 
 ## Reference attributes ##
 
@@ -394,7 +394,7 @@ use can be used to point directly to the associated declaration node.
 
 Reference attributes can be defined in Kiama just like other attribute
 values. Nothing special needs to be done to represent the reference;
-it's just a normal Scala reference. See the [Dataflow|Dataflow] example for
+it's just a normal Scala reference. See the [[Dataflow|Dataflow]] example for
 attributes that are defined by reference to represent the control flow
 of a program.
 
@@ -437,7 +437,7 @@ val a : CachedParamAttribute[T,U,V] =
 
 where `T` is the type of the parameter, `U` is the type of tree nodes
 for which this attribute is defined and `V` is the type of the
-attribute value. See the `lookup` attribute of the [PicoJava|PicoJava] example
+attribute value. See the `lookup` attribute of the [[PicoJava|PicoJava]] example
 for a full example of the use of`paramAttr`.
 
 `paramAttr` provides caching behaviour for parameterised attributes
@@ -481,7 +481,7 @@ In this definition `v` (of type `V`) is the initial value of the
 attribute and the cases are used to define subsequent values in terms
 of other, possibly circular, attributes.
 
-See the [Dataflow|Dataflow] example for an illustration of the use of circular
+See the [[Dataflow|Dataflow]] example for an illustration of the use of circular
 attributes to define iterative dataflow equations to compute live
 variables for an imperative programming language.
 
@@ -603,4 +603,4 @@ is also updated at blocks to define nested scopes. Finally, it is
 accessed at identifier use nodes in order to check those uses against
 the environment at that point.
 
-Up: UserManual, Prev: [Rewriting|Rewriting], Next: [Machines|Machines]
+Up: UserManual, Prev: [[Rewriting|Rewriting]], Next: [[Machines|Machines]]

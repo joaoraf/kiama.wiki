@@ -1,4 +1,4 @@
-Up: [Documentation|Documentation], Next: [Examples|Examples]
+Up: [[Documentation|Documentation]], Next: [[Examples|Examples]]
 
 # Kiama #
 
@@ -38,25 +38,25 @@ by Odersky, Spoon and Venners is highly recommended.
 
 The rest of this user manual contains the following sections:
 
-  * [an overview of the context in which the Kiama library facilities are used|Context]
+  * [[an overview of the context in which the Kiama library facilities are used|Context]]
   * Some discussion of how to get data into a form that Kiama can manipulate:
-    * [Parsing|Parsing]
+    * [[Parsing|Parsing]]
   * one section for each of the major processing paradigms supported by Kiama:
-    * [strategy-based rewriting|Rewriting]
-    * [attribute definition|Attribution]
-    * [abstract state machines|Machines]
-    * [pretty printing|PrettyPrinting]
+    * [[strategy-based rewriting|Rewriting]]
+    * [[attribute definition|Attribution]]
+    * [[abstract state machines|Machines]]
+    * [[pretty printing|PrettyPrinting]]
 
-[Examples|Examples] are also available, ranging from simple illustrations of
+[[Examples|Examples]] are also available, ranging from simple illustrations of
 usage to more complex language implementations and processing tasks.
 New users should read the user manual and then consult the examples
 for more detail.
 
 More research-oriented material in the form of papers, talks and slides can be
-found on the [Research|Research] page.
+found on the [[Research|Research]] page.
 
 See the
 [API documentation](http://wiki.kiama.googlecode.com/hg/doc/1.4.0/api/index.html)
 for details about classes and methods provided in Kiama releases.
 
-Up: [Documentation|Documentation], Next: [Examples|Examples]
+Up: [[Documentation|Documentation]], Next: [[Examples|Examples]]

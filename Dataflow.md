@@ -1,4 +1,4 @@
-Up: [Examples|Examples], Next: [Imperative|Imperative]
+Up: [[Examples|Examples]], Next: [[Imperative|Imperative]]
 
 This example shows how Kiama's reference attributes can be used to
 define a control flow graph for an imperative language. Circular
@@ -183,4 +183,4 @@ while loop.
 sbt 'test-only org.kiama.example.dataflow.DataflowTests'
 ```
 
-Up: [Examples|Examples], Next: [Imperative|Imperative]
+Up: [[Examples|Examples]], Next: [[Imperative|Imperative]]

@@ -1,6 +1,6 @@
-Up: [Parsing|Parsing], Next: ParserCombs
+Up: [[Parsing|Parsing]], Next: ParserCombs
 
-See also [Parsing|Parsing] and ParserCombs for general information about defining
+See also [[Parsing|Parsing]] and ParserCombs for general information about defining
 and using parser combinators.
 
 Most parsers for use with Kiama will operate on character input.
@@ -97,4 +97,4 @@ Note that the printable representation of a `Failure` includes the
 location of the failure, so it is almost always better to print the
 entire `Failure` than just its message.
 
-Up: [Parsing|Parsing], Next: ParserCombs
+Up: [[Parsing|Parsing]], Next: ParserCombs

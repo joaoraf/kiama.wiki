@@ -1,4 +1,4 @@
-Up: [Parsing|Parsing], Prev: ParserInput
+Up: [[Parsing|Parsing]], Prev: ParserInput
 
 Like any combinator-based approach to parsing, Scala's library starts
 with simple parsers and uses functions to combine them into more
@@ -11,7 +11,7 @@ Kiama contains a
 that provides useful operations to augment the ones provided by the
 Scala library. We mention those facilities at the end of this page.
 
-See also [Parsing|Parsing] and [ParserInput|ParserInput] for general information about
+See also [[Parsing|Parsing]] and [[ParserInput|ParserInput]] for general information about
 defining and using parser combinators.
 
 ## Simple parsers ##
@@ -99,7 +99,7 @@ regular expression from `RegexParsers`.
 utility trait that allows white space to be defined using
 a parser instead of just a regular expression. Using a parser means that some
 forms of white space, such as nested comments, are easier to define. See the
-[Oberon0|Oberon0] example for an application of this technique.)
+[[Oberon0|Oberon0]] example for an application of this technique.)
 
 A cousin of `literal` is `regex` which recognises input that matches a
 given regular expression. For example, a decimal number might be
@@ -387,7 +387,7 @@ def not[T] (p : => Parser[T]) : Parser[Unit]
 
 A common usage of `not` is to ensure that identifiers are not allowed
 to have the same form as keywords, as described above in
-[#Identifiers|#Identifiers].
+[[#Identifiers|#Identifiers]].
 
 ## Left recursion and memoisation ##
 
@@ -464,7 +464,7 @@ value returned by `p` is an instance of the
 annotated with the current input position.
 
 This approach to position handling is used in a number of the Kiama
-examples. E.g., in the [Lambda2|Lambda2] example, the `exp0` parser is written
+examples. E.g., in the [[Lambda2|Lambda2]] example, the `exp0` parser is written
 as follows so that positions are attached to basic expressions.
 
 ```
@@ -477,7 +477,7 @@ The `positioned` will only work if the tree nodes being constructed
 are instances of `Positional`, so it is usual to declare that
 supertype when the tree type is being defined.
 
-Kiama's [Messaging|Messaging] module is designed to work with values that are
+Kiama's [[Messaging|Messaging]] module is designed to work with values that are
 instances of `Positional`.  All you need to do is pass such a value
 to the `message` method and the position information will be used
 automatically.
@@ -581,4 +581,4 @@ implicit def parseResultToTuple2[A,B] (p : Parser[A ~ B]) : PackratParser[(A,B)]
     p ^^ { case a ~ b => (a,b) }
 ```
 
-Up: [Parsing|Parsing], Prev: ParserInput
+Up: [[Parsing|Parsing]], Prev: ParserInput

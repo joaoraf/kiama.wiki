@@ -1,4 +1,4 @@
-Up: [Context|Context], Prev: [Collections|Collections]
+Up: [[Context|Context]], Prev: [[Collections|Collections]]
 
 Any Scala reference value can have attributes defined for it using
 Kiama.
@@ -6,8 +6,8 @@ Kiama.
 Rewriting is more problematic because Kiama needs to have access to
 the components of a value in order to be able to rewrite it in a
 generic fashion. Kiama has built-in support for rewriting of `Product`
-values (see [CaseClasses|CaseClasses]), and `GenTraversable` or `Map` collections
-(see [Collections|Collections]), since the Scala library provides mechanisms for
+values (see [[CaseClasses|CaseClasses]]), and `GenTraversable` or `Map` collections
+(see [[Collections|Collections]]), since the Scala library provides mechanisms for
 accessing their components.
 
 You can make other types of value rewritable by having them implement
@@ -42,4 +42,4 @@ See Kiama's `imperative` example (file
 [ASTNonCase.scala](https://code.google.com/p/kiama/source/browse/library/src/org/kiama/example/imperative/ASTNonCase.scala))
 for an example of how to define `Rewritable` instances.
 
-Up: [Context|Context], Prev: [CaseClasses|CaseClasses]
+Up: [[Context|Context]], Prev: [[CaseClasses|CaseClasses]]

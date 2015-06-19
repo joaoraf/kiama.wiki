@@ -1,4 +1,4 @@
-Up: [Examples|Examples], Prev: [Lambda2|Lambda2]
+Up: [[Examples|Examples]], Prev: [[Lambda2|Lambda2]]
 
 A compiler for the Oberon-0 programming language defined in Niklaus
 Wirth's book
@@ -12,4 +12,4 @@ The example makes extensive use of attribution, pretty printing and rewriting.
 It also uses Scala's traits and mixin facility to define components of the
 compiler and assemble them to create the challenge artefacts.
 
-Up: [Examples|Examples], Prev: [Lambda2|Lambda2]
+Up: [[Examples|Examples]], Prev: [[Lambda2|Lambda2]]

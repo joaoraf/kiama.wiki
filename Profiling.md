@@ -1,11 +1,11 @@
-Up: UserManual, Prev: [ReadEvalPrintLoops|ReadEvalPrintLoops]
+Up: UserManual, Prev: [[ReadEvalPrintLoops|ReadEvalPrintLoops]]
 
 This page briefly describes Kiama's support of profiling the execution of
 Kiama-based programs.
 
 For more detailed descriptions of the motivations behind this profiling
 support and how it works, please see our SLE 2012 paper on the
-[Kiama research wiki page|Research].
+[[Kiama research wiki page|Research]].
 
 Please consult the documentation for our `dsprofile` library to find out
 more about the implementation of profiling for internal domain-specific
@@ -225,4 +225,4 @@ See the PicoJava example for details of how to use the trait.
 The `ProfilingCompiler` trait illustrates how to interface with the
 `dsprofile` library if you wish to do so directly.
 
-Up: UserManual, Prev: [ReadEvalPrintLoops|ReadEvalPrintLoops]
+Up: UserManual, Prev: [[ReadEvalPrintLoops|ReadEvalPrintLoops]]

@@ -30,9 +30,9 @@ Collaborators on the Kiama project have included the [Software Engineering Resea
 ## How to find out about Kiama ##
 
   * Examples: see further down this page
-  * [Installation information|Installation]
-  * [Documentation wiki|Documentation]
-  * [Papers and presentations|Research]
+  * [[Installation information|Installation]]
+  * [[Documentation wiki|Documentation]]
+  * [[Papers and presentations|Research]]
   * Mailing lists:
     * The [kiama Google Group](http://groups.google.com/group/kiama) is a forum for announcements and general discussion about Kiama.
     * The [kiama-commit Google Group](http://groups.google.com/group/kiama-commit) receives commit messages and messages relating to continuous build problems.
