@@ -1,5 +1,4 @@
-Up: UserManual, Prev: [Rewriting](Rewriting.md), Next: [Machines](Machines.md)
-
+Up: UserManual, Prev: [Rewriting](Rewriting.md), Next: [Machines]
 This page provides an overview of Kiama's support for
 _attribute grammars_. For the context in which this part of the library
 operates, see [Context](Context.md). Attribute grammars are used in the following
