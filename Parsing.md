@@ -1,4 +1,4 @@
-Up: UserManual, Prev: [Context](Context.md), Next: [Rewriting](Rewriting.md)
+Up: UserManual, Prev: [Context|Context], Next: [Rewriting|Rewriting]
 
 It is necessary to have a tree representation of the data that is
 to be manipulated in order to use Kiama's facilities. This
@@ -37,7 +37,7 @@ implementation. This chapter from the first edition of the book is freely
 More detailed information on using the parsing library with Kiama can be
 found in these pages:
 
-  * [Parser basics, inputs and results](ParserInput.md)
-  * [Constructing parsers](ParserCombs.md)
+  * [Parser basics, inputs and results|ParserInput]
+  * [Constructing parsers|ParserCombs]
 
-Up: UserManual, Prev: [Context](Context.md), Next: [Rewriting](Rewriting.md)
+Up: UserManual, Prev: [Context|Context], Next: [Rewriting|Rewriting]

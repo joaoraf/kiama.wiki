@@ -1,4 +1,4 @@
-Up: UserManual, Prev: [Messaging](Messaging.md), Next: [Profiling](Profiling.md)
+Up: UserManual, Prev: [Messaging|Messaging], Next: [Profiling|Profiling]
 
 Some language processors operate most naturally as interactive
 software that reads user input, turns that input into a structured
@@ -10,9 +10,9 @@ Kiama provides simple support in the `org.kiama.util` package for creating
 REPLs of various kinds. The following examples make particular use of
 the REPL support:
 
-  * [Imperative](Imperative.md)
-  * [Lambda](Lambda.md)
-  * [Lambda2](Lambda2.md)
+  * [Imperative|Imperative]
+  * [Lambda|Lambda]
+  * [Lambda2|Lambda2]
 
 ## The `REPL` trait ##
 
@@ -62,7 +62,7 @@ providing a `processline` implementation you should provide:
 
   * `def start : Parser[T]`
 
-> A [parser](Parsing.md) that returns a value of type T.
+> A [parser|Parsing] that returns a value of type T.
 
   * `def process (t : T) : Unit`
 
@@ -115,4 +115,4 @@ connectInput in run := true
 outputStrategy in run := Some (StdoutOutput)
 ```
 
-Up: UserManual, Prev: [Messaging](Messaging.md)
+Up: UserManual, Prev: [Messaging|Messaging]

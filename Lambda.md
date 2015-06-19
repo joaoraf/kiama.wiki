@@ -1,4 +1,4 @@
-Up: [Examples](Examples.md), Prev: [Imperative](Imperative.md), Next: [Lambda2](Lambda2.md)
+Up: [Examples|Examples], Prev: [Imperative|Imperative], Next: [Lambda2|Lambda2]
 
 This example shows how Kiama's rewriting library can be used to implement
 a simple un-typed version of the
@@ -52,8 +52,8 @@ case class Sub (m : Exp, x : Idn, n : Exp) extends Exp
 
 File: [org.kiama.example.lambda.Lambda.scala](https://code.google.com/p/kiama/source/browse/library/src/org/kiama/example/lambda/Lambda.scala)
 
-The [parser](Parsing.md) is a simple application of Scala's [parser combinators](ParserCombs.md).
-(See the [Imperative](Imperative.md) example for more explanation of a similar parser.)
+The [parser|Parsing] is a simple application of Scala's [parser combinators|ParserCombs].
+(See the [Imperative|Imperative] example for more explanation of a similar parser.)
 
 ```
 lazy val start =
@@ -219,4 +219,4 @@ Some simple tests of lambda calculus evaluation.
 sbt 'test-only org.kiama.example.lambda.LambdaTests'
 ```
 
-Up: [Examples](Examples.md), Prev: [Imperative](Imperative.md), Next: [Lambda2](Lambda2.md)
+Up: [Examples|Examples], Prev: [Imperative|Imperative], Next: [Lambda2|Lambda2]

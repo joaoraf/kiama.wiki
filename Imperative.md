@@ -1,9 +1,9 @@
-Up: [Examples](Examples.md), Prev: [Dataflow](Dataflow.md), Next: [Lambda](Lambda.md)
+Up: [Examples|Examples], Prev: [Dataflow|Dataflow], Next: [Lambda|Lambda]
 
 This example contains an abstract syntax tree structure for a simple
 imperative programming language, a parser that creates instances of
 the abstract syntax from textual representations of imperative
-language programs and a [read-eval-print loop](ReadEvalPrintLoops.md) that
+language programs and a [read-eval-print loop|ReadEvalPrintLoops] that
 inputs programs and prints their tree representations. The imperative
 language is mostly used to implement tests of the Kiama rewriting
 library, so there is also quite a bit of test-related scaffolding.
@@ -50,7 +50,7 @@ type Idn = String
 
 File: [org.kiama.example.imperative.Imperative.scala](https://code.google.com/p/kiama/source/browse/library/src/org/kiama/example/imperative/Imperative.scala)
 
-The parser is written using Kiama's [parsing combinator library](Parsing.md).
+The parser is written using Kiama's [parsing combinator library|Parsing].
 Lazy values are used to enable the parsers to be defined in any order.
 
 A whole parse is a parse of a single statement that consumes all of the
@@ -128,8 +128,8 @@ lazy val keyword : Parser[String] =
 File: [org.kiama.example.imperative.PrettyPrinter.scala](https://code.google.com/p/kiama/source/browse/library/src/org/kiama/example/imperative/PrettyPrinter.scala)
 
 The example includes a simple pretty-printer that uses Kiama's
-[pretty-printing library](PrettyPrinting.md).  See the end of the
-[pretty-printing library documentation](PrettyPrinting.md) for a
+[pretty-printing library|PrettyPrinting].  See the end of the
+[pretty-printing library documentation|PrettyPrinting] for a
 description of the imperative pretty printer.
 
 ## Read-eval-print loop ##
@@ -137,9 +137,9 @@ description of the imperative pretty printer.
 File: [org.kiama.example.imperative.Imperative.scala](https://code.google.com/p/kiama/source/browse/library/src/org/kiama/example/imperative/Imperative.scala)
 
 Kiama provides some basic facilities to make it easy to define
-[read-eval-print loops (REPLs)](ReadEvalPrintLoops.md). In the imperative
+[read-eval-print loops (REPLs)|ReadEvalPrintLoops]. In the imperative
 example the main REPL parses program text and prints the resulting
-tree representations. (See [#Running](#Running.md) for an example execution.)
+tree representations. (See [#Running|#Running] for an example execution.)
 
 ```
 object Imperative extends ParsingREPL[Stmt] with Parser {
@@ -193,7 +193,7 @@ def genAsgn (sz : Int) =
 ```
 
 There is also a REPL that generates random imperative programs and
-prints them.  (See [#Running](#Running.md) for an example execution.)
+prints them.  (See [#Running|#Running] for an example execution.)
 
 ```
 object ImperativeGen extends GeneratingREPL[AST.Stmt] with Generator with PrettyPrinter {
@@ -263,4 +263,4 @@ Workshop 2007 paper about the
 sbt 'test-only org.kiama.rewriting.UniplateTests'
 ```
 
-Up: [Examples](Examples.md), Prev: [Dataflow](Dataflow.md), Next: [Lambda](Lambda.md)
+Up: [Examples|Examples], Prev: [Dataflow|Dataflow], Next: [Lambda|Lambda]

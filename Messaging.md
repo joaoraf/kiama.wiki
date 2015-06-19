@@ -6,7 +6,7 @@ time, for example for output.
 
 The following examples make particular use of the messaging module:
 
-  * [Lambda2](Lambda2.md)
+  * [Lambda2|Lambda2]
 
 ## Messaging ##
 

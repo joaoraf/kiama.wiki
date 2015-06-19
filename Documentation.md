@@ -1,26 +1,26 @@
-  * [User manual](UserManual.md)
-    * [Kiama's context](Context.md)
-      * [Using case classes to define representations](CaseClasses.md)
-      * [Operating on collections](Collections.md)
-      * [Define custom rewritable representations](Rewritable.md)
-    * [Packrat parsing](Parsing.md)
-      * [The input used by parsers](ParserInput.md)
-      * [Defining parsers using combinators](ParserCombs.md)
-    * [Term rewriting](Rewriting.md)
-    * [Attribute grammars](Attribution.md)
-    * [Abstract state machines](Machines.md)
-    * [Pretty printing](PrettyPrinting.md)
-    * [Messages](Messaging.md)
-    * [Read-eval-print loops](ReadEvalPrintLoops.md)
-    * [Profiling program execution](Profiling.md)
-  * [Examples](Examples.md)
-    * [Dataflow analysis](Dataflow.md)
-    * [Simple imperative language](Imperative.md)
-    * [Simple lambda calculus](Lambda.md)
-    * [More complex lambda calculus](Lambda2.md)
-    * [Wirth's teaching language](Oberon0.md)
-  * [Research reading](Research.md)
+  * [User manual|UserManual]
+    * [Kiama's context|Context]
+      * [Using case classes to define representations|CaseClasses]
+      * [Operating on collections|Collections]
+      * [Define custom rewritable representations|Rewritable]
+    * [Packrat parsing|Parsing]
+      * [The input used by parsers|ParserInput]
+      * [Defining parsers using combinators|ParserCombs]
+    * [Term rewriting|Rewriting]
+    * [Attribute grammars|Attribution]
+    * [Abstract state machines|Machines]
+    * [Pretty printing|PrettyPrinting]
+    * [Messages|Messaging]
+    * [Read-eval-print loops|ReadEvalPrintLoops]
+    * [Profiling program execution|Profiling]
+  * [Examples|Examples]
+    * [Dataflow analysis|Dataflow]
+    * [Simple imperative language|Imperative]
+    * [Simple lambda calculus|Lambda]
+    * [More complex lambda calculus|Lambda2]
+    * [Wirth's teaching language|Oberon0]
+  * [Research reading|Research]
   * Other
-    * [Installation](Installation.md)
-    * [Releases](Releases.md)
-    * [Style guide for developers](StyleGuide.md)
+    * [Installation|Installation]
+    * [Releases|Releases]
+    * [Style guide for developers|StyleGuide]
